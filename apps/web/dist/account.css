@@ -1,0 +1,26 @@
+/* Account connection additions (account.js). Uses the dashboard's existing type and colour. */
+.nk-details{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.25rem;margin:1rem 0;font-variant-numeric:tabular-nums}
+.nk-details dt{opacity:.65;font-size:.85em;letter-spacing:.06em;text-transform:uppercase;align-self:center}
+.nk-details dd{margin:0;font-weight:600;word-break:break-all}
+.nk-form{display:grid;gap:.75rem}
+.nk-form label{display:grid;gap:.4rem;font-size:.85em;letter-spacing:.06em;text-transform:uppercase}
+.nk-form input{font:inherit;font-size:1.4rem;letter-spacing:0;text-transform:none;padding:.6rem .8rem;border:1px solid currentColor;border-radius:.5rem;background:transparent;color:inherit}
+.nk-error{min-height:1.2em;margin:0;color:#a3341f}
+.nk-activity{list-style:none;margin:0;padding:0}
+.nk-activity li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.nk-activity li span{display:grid;gap:.15rem;min-width:0}
+.nk-activity li small{opacity:.6}
+.nk-activity li strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.nk-activity li strong.in{color:#2f6b3a}
+.balance-sub .text-link{font:inherit;padding:0;margin-left:.25rem}
+.nk-wallet-links{display:grid;gap:.6rem;margin:1rem 0}
+.nk-wallet-links a{text-align:center;text-decoration:none}
+.nk-wallet-choice{display:flex;align-items:center;justify-content:center;gap:.6rem}
+.nk-wallet-choice img{width:28px;height:28px;border-radius:6px;flex:none}
+.nk-form select{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;padding:.6rem .8rem;border:1px solid currentColor;border-radius:.5rem;background:transparent;color:inherit}
+#freeze-card[hidden]{display:none}
+.payment-code{margin-top:1rem;padding:.9rem 1rem;border:1px solid currentColor;border-radius:.75rem}
+.payment-code[hidden]{display:none}
+.payment-code strong{display:block;font-size:2rem;letter-spacing:.3em;font-variant-numeric:tabular-nums;margin:.3rem 0}
+.payment-code p{margin:0 0 .4rem;opacity:.8}
+.nk-deposit-address{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;word-break:break-all;padding:.75rem 1rem;margin:1rem 0;background:#f6efe2;border:1px solid #7f624d33;border-radius:8px;color:#32261c;user-select:all}
